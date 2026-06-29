@@ -1,0 +1,10 @@
+[project]
+name = "flixguard"
+version = "0.1.0"
+description = "Netflix watch-time quota guard for Fire TV devices."
+requires-python = ">=3.11"
+dependencies = ["pyyaml>=6.0"]
+
+[tool.pytest]
+testpaths = ["tests"]
+pythonpath = ["src"]
